@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <title>Quote </title>
+</head>
+
+<body>
+    <div class="container py-5">
+        <h1 class="fw-bold display-4">Quote of the Day</h1>
+        <p class="fs-5">Press the button below to receive a random quote!</p>
+
+        <button onclick="generateQuote()">New Quote</button>
+
+        <div id="quote-section" class="mt-4">
+            <p id="quote" class="fs-4 fst-italic"></p>
+            <p id="author" class="fw-bold mt-2"></p>
+        </div>
+    </div>
+    <script src="./js/index.js"></script>
+
+</body>
+
+</html>
